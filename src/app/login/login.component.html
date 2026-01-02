@@ -1,0 +1,22 @@
+<div class="container col-md-4 mt-5">
+  <h3>Login</h3>
+
+  <input class="form-control mb-2"
+         [(ngModel)]="username"
+         placeholder="Username">
+
+  <input class="form-control mb-2"
+         [(ngModel)]="password"
+         type="password"
+         placeholder="Password">
+
+  <button class="btn btn-primary w-100" (click)="login()">
+    Login
+  </button>
+
+  <p class="text-danger mt-2">{{ error }}</p>
+
+  <small class="text-muted">
+    Username: <b>admin</b> | Password: <b>admin123</b>
+  </small>
+</div>
